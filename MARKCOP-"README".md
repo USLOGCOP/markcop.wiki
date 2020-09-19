@@ -4,13 +4,13 @@
 ---------------------------------
 
 Make sure you have NPM, Maven, and GIT installed:
-https://www.npmjs.com/get-npm
-https://maven.apache.org/install.html
-https://desktop.github.com/
+* https://www.npmjs.com/get-npm
+* https://maven.apache.org/install.html
+* https://desktop.github.com/
 
 Chose an IDE (both Visual Studio Code and Community are free)
-https://code.visualstudio.com/download
-https://visualstudio.microsoft.com/vs/community/
+* https://code.visualstudio.com/download
+* https://visualstudio.microsoft.com/vs/community/
 
 -- If you have an old version of NPM installed then you may want to update your global packages with this command:
 
